@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:01:24.177Z",
+  "generatedAt": "2026-11-30T10:47:24.319Z",
   "monthDay": "11-30",
   "source": "wikimedia",
   "featured": [
@@ -31,8 +31,14 @@
         "link": "https://zh.wikipedia.org/wiki/383%E5%B9%B4"
       },
       {
+        "year": 883,
+        "text": "阿布·阿巴斯在巴格達舉行遊行，慶祝阿巴斯王朝平定津芝叛亂。",
+        "thumb": "",
+        "link": "https://zh.wikipedia.org/wiki/883%E5%B9%B4"
+      },
+      {
         "year": 1609,
-        "text": "伽利略第一次用望远镜观测月球。",
+        "text": "伽利略·伽利莱第一次用望远镜观测月球。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1609%E5%B9%B4"
       },
@@ -89,12 +95,6 @@
         "text": "英格蘭足球代表隊與蘇格蘭足球代表隊於格拉斯哥進行史上第一場正式國際足球賽事。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1872%E5%B9%B4"
-      },
-      {
-        "year": 1924,
-        "text": "人类首次通过无线电波将一张图片传送过大西洋。",
-        "thumb": "",
-        "link": "https://zh.wikipedia.org/wiki/1924%E5%B9%B4"
       }
     ],
     "births": [
@@ -137,16 +137,16 @@
         "link": "https://zh.wikipedia.org/wiki/1016%E5%B9%B4"
       },
       {
+        "year": 1204,
+        "text": "伊姆雷，匈牙利及克羅埃西亞國王（1174年出生）",
+        "thumb": "",
+        "link": "https://zh.wikipedia.org/wiki/1204%E5%B9%B4"
+      },
+      {
         "year": 1602,
         "text": "立花誾千代，日本戰國女城主（1569年出生）",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1602%E5%B9%B4"
-      },
-      {
-        "year": 1603,
-        "text": "威廉·吉尔伯特，英国物理学家（1540年出生）",
-        "thumb": "",
-        "link": "https://zh.wikipedia.org/wiki/1603%E5%B9%B4"
       }
     ],
     "holidays": [

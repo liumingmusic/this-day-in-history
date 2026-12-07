@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:56:30.216Z",
+  "generatedAt": "2026-12-07T10:44:16.326Z",
   "monthDay": "12-07",
   "source": "wikimedia",
   "featured": [
@@ -67,18 +67,6 @@
         "link": "https://zh.wikipedia.org/wiki/1873%E5%B9%B4"
       },
       {
-        "year": 1889,
-        "text": "第一个充气轮胎受专利保护。",
-        "thumb": "",
-        "link": "https://zh.wikipedia.org/wiki/1889%E5%B9%B4"
-      },
-      {
-        "year": 1926,
-        "text": "第一台电冰箱受美国专利保护。",
-        "thumb": "",
-        "link": "https://zh.wikipedia.org/wiki/1926%E5%B9%B4"
-      },
-      {
         "year": 1941,
         "text": "大日本帝國海軍針對美國太平洋艦隊總部所在地夏威夷領地珍珠港發動突襲作戰（圖），太平洋戰爭爆發。",
         "thumb": "",
@@ -95,6 +83,18 @@
         "text": "《黎巴嫩憲法（英语：Constitution of Lebanon）》第五條獲通過，該條文規定了黎巴嫩國旗的樣式。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1943%E5%B9%B4"
+      },
+      {
+        "year": 1944,
+        "text": "日本紀伊半島外海發生Mw 8.1的強烈地震，造成1,223人死亡。",
+        "thumb": "",
+        "link": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4"
+      },
+      {
+        "year": 1945,
+        "text": "马来亚华人大屠杀主谋山下奉文在马尼拉军事法庭终审被判处死刑，于隔年2月23日执行。",
+        "thumb": "",
+        "link": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4"
       }
     ],
     "births": [

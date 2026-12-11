@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:08:26.661Z",
+  "generatedAt": "2026-12-11T11:15:09.524Z",
   "monthDay": "12-11",
   "source": "wikimedia",
   "featured": [
@@ -35,6 +35,12 @@
         "text": "匈奴前趙将领劉曜率军攻陷長安，俘虏晋愍帝，西晋灭亡。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/316%E5%B9%B4"
+      },
+      {
+        "year": 861,
+        "text": "阿拔斯王朝哈里發穆塔瓦基勒遭其衛兵刺殺，由此拉開薩邁拉無政府時期的序幕。",
+        "thumb": "",
+        "link": "https://zh.wikipedia.org/wiki/861%E5%B9%B4"
       },
       {
         "year": 927,
@@ -89,12 +95,6 @@
         "text": "英國國王愛德華八世為了和辛普森夫人結婚宣布退位，愛德華八世二弟約克公爵阿爾伯特王子繼位稱喬治六世。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4"
-      },
-      {
-        "year": 1941,
-        "text": "第二次世界大戰:德國和意大利對美國宣戰。美國亦在同日回宣兩國。",
-        "thumb": "",
-        "link": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4"
       }
     ],
     "births": [

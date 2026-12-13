@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:14:31.289Z",
+  "generatedAt": "2026-12-13T09:21:27.029Z",
   "monthDay": "12-13",
   "source": "wikimedia",
   "featured": [
@@ -44,7 +44,7 @@
       },
       {
         "year": 1577,
-        "text": "英格兰海盗法蘭西斯·德瑞克开始其环球航行。",
+        "text": "法蘭西斯·德瑞克從英國普利茅斯啟航，開始環球航行。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1577%E5%B9%B4"
       },
@@ -65,6 +65,12 @@
         "text": "美國聯邦軍波多馬克軍團在弗雷德里克斯堡戰役中遭遇邦聯軍北維吉尼亞軍團強烈反擊。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1862%E5%B9%B4"
+      },
+      {
+        "year": 1928,
+        "text": "喬治·蓋希文受爵士樂啟發的管弦樂作品《一個美國人在巴黎》於紐約卡內基音樂廳首演。",
+        "thumb": "",
+        "link": "https://zh.wikipedia.org/wiki/1928%E5%B9%B4"
       },
       {
         "year": 1937,
@@ -89,12 +95,6 @@
         "text": "马卡里奥斯大主教当选为塞浦路斯总统。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1959%E5%B9%B4"
-      },
-      {
-        "year": 1964,
-        "text": "刘少奇发布中华人民共和国主席特赦令，对于确实改恶从善的满洲国和蒙疆自治政府的战争罪犯实行特赦。同时对所谓的“國民黨蔣介石集團”實行特赦。",
-        "thumb": "",
-        "link": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4"
       }
     ],
     "births": [
@@ -143,10 +143,10 @@
         "link": "https://zh.wikipedia.org/wiki/1250%E5%B9%B4"
       },
       {
-        "year": 1521,
-        "text": "曼努埃尔一世，葡萄牙國王（1469年出生）",
+        "year": 1466,
+        "text": "多那太羅，義大利雕刻家（約1386年出生）",
         "thumb": "",
-        "link": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4"
+        "link": "https://zh.wikipedia.org/wiki/1466%E5%B9%B4"
       }
     ],
     "holidays": [

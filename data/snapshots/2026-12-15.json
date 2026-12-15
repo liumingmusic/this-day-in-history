@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:35:06.243Z",
+  "generatedAt": "2026-12-15T15:51:04.019Z",
   "monthDay": "12-15",
   "source": "wikimedia",
   "featured": [
@@ -61,6 +61,12 @@
         "link": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4"
       },
       {
+        "year": 1906,
+        "text": "大北方、皮卡迪利及布朗普頓鐵路正式通車，這是一條全長14.17公里、連接倫敦哈默史密斯與芬斯伯里公園的深層地下鐵路。",
+        "thumb": "",
+        "link": "https://zh.wikipedia.org/wiki/1906%E5%B9%B4"
+      },
+      {
         "year": 1914,
         "text": "日本福岡縣方城煤礦發生嚴重礦災（英语：Hōjō_Coal_Mine_Disaster），造成687人死亡。",
         "thumb": "",
@@ -89,12 +95,6 @@
         "text": "駐日盟軍總司令部發布《神道指令》，廢除日本國家神道體制。",
         "thumb": "",
         "link": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4"
-      },
-      {
-        "year": 1970,
-        "text": "蘇聯太空探測器金星7號成功於金星表面著陸，成為史上第一個於其他行星成功著陸的探測器。",
-        "thumb": "",
-        "link": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4"
       }
     ],
     "births": [

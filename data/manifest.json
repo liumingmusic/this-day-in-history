@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-20T07:22:12.722Z",
+  "updatedAt": "2026-12-21T00:50:52.628Z",
   "snapshots": [
+    {
+      "file": "2026-12-21.json",
+      "monthDay": "12-21",
+      "generatedAt": "2026-12-21T00:50:52.628Z",
+      "total": 25
+    },
     {
       "file": "2026-12-20.json",
       "monthDay": "12-20",
@@ -353,12 +359,6 @@
       "file": "2026-10-23.json",
       "monthDay": "10-23",
       "generatedAt": "2026-10-23T06:43:36.003Z",
-      "total": 28
-    },
-    {
-      "file": "2026-10-22.json",
-      "monthDay": "10-22",
-      "generatedAt": "2026-10-22T06:48:55.502Z",
       "total": 28
     }
   ]
